@@ -1,0 +1,56 @@
+.mat main{width:98%;max-width:2600px}
+.mat #case{overflow:clip}
+.mat #panel,.mat #rear{container-type:inline-size}
+.mat #panel{width:54.16667%;height:21.71cqw}
+.mat #panel .module{translate:none}
+.mat #rear{height:9.55cqw}
+.mat .blue{--bg:#81caca}
+.mat .green{--bg:#97c793}
+.mat .red{--bg:#f48991}
+.mat .yellow{--bg:#eac354}
+.mat h2{font-size:1.28cqw}
+.mat .mini{font-size:.92cqw;font-weight:800}
+.mat .jack span{font-size:.86cqw}
+.mat .switch{width:max-content;min-width:6.5cqw}
+.mat .switch button{font-size:.85cqw}
+.mat #panel .switch button{padding:.19cqw}
+.mat .label{font-size:.97cqw}
+.mat .val{font-size:.9cqw}
+.mat #actual{display:block;position:static;font-size:.81cqw;padding-top:.18cqw}
+.mat .fader{height:17.2cqw}
+.mat .selector .scale{gap:.23cqw}
+.mat .tiny{width:1.7cqw;height:1.7cqw}
+.mat .tiny .label{font-size:.76cqw}
+.mat .black{width:2.08%}
+.mat #plate{background:#e8e4d7;color:#171818}
+.mat #plate strong span{-webkit-text-stroke-color:#171818}
+.mat #status{color:#63381c}
+.mat #lights i{width:.68cqw;height:.68cqw;border-radius:50%;background:#272c27}
+.mat #lights .on{background:#e64d27;box-shadow:0 0 .4cqw #f45}
+.mat #panel .module:nth-child(4) .cap:first-of-type .label{white-space:normal}
+@media(min-width:1450px){
+ .mat #panel .jack span{font-size:.91cqw}
+ .mat #panel .val{font-size:.94cqw}
+ .mat #panel .switch button{font-size:.92cqw}
+}
+@media(max-width:1449px){
+ .mat #panel{width:108.33333%;height:87.5cqw}
+ .mat #panel .module:nth-child(n+6){translate:-92.30769cqw 40.70513cqw}
+}
+@media(max-width:959px){
+ .mat #panel{width:150%;height:182.21cqw}
+ .mat #panel .module:nth-child(n){translate:var(--shift) var(--row)}
+ .mat #panel .module:nth-child(1){translate:3.85cqw 0}
+ .mat #panel .module:nth-child(2),.mat #panel .module:nth-child(3),.mat #panel .module:nth-child(9){translate:calc(var(--shift) + 3.85cqw) 0}
+ .mat #panel .module:nth-child(4),.mat #panel .module:nth-child(5),.mat #panel .module:nth-child(7){translate:calc(var(--shift) + 3.52cqw) var(--row)}
+ .mat #panel .jack span{font-size:.89cqw}
+ .mat #panel .switch button{font-size:.91cqw}
+ .mat #panel .val{font-size:.92cqw}
+ .mat #rear{width:100%;height:13cqw}
+ .mat #rear [data-port],.mat #rear #input{translate:none}
+ .mat #rear .jack{scale:1.42}
+ .mat #rear #input{font-size:1.55cqw}
+ .mat #rear .pot{scale:1.3}
+ .mat #rear .jack span{font-size:.92cqw}
+ .mat #plate #lights i{height:1.6cqw;width:1.6cqw}
+}

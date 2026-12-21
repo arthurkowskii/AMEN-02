@@ -1,0 +1,39 @@
+.amen main{width:min(98%,1800px)}
+.amen #case{background:linear-gradient(90deg,#403d36,#b6ad98 1%,#30332f 1.7% 98.3%,#b6ad98 99%,#403d36);overflow:clip}
+.amen #panel{height:54.2cqw;container-type:inline-size}
+.amen #panel .lower{translate:0 22.18cqw}
+.amen .module{--ink:#eeecdc;--bg:#313637;border-color:#aaa99b}
+.amen .source,.amen .green{--ink:#252924;--bg:#eae5d2}
+.amen .yellow,.amen .red{--ink:#242521;--bg:#e2af62}
+.amen .knock{--bg:#e98a5a}
+.amen .monitor{--ink:#e4e6d9;--bg:#202626}
+.amen #panel h2{letter-spacing:.1em}
+.amen .jack span{font-size:.79cqw}
+.amen .val{font-size:.86cqw}
+.amen .label{font-size:.91cqw}
+.amen .source .val{font-size:.94cqw}
+.amen [data-name="FILTER"] #actual{font-size:.81cqw}
+.amen .source .selector .scale{gap:.28cqw}
+.amen .source [aria-label$="BANK"] .scale{display:none}
+.amen .source [aria-label$="BANK"]{width:3.88cqw;height:3.88cqw}
+.amen .source [aria-label$="BANK"] .val{background:#20332a;color:#acffbf;padding:.08cqw .48cqw;border-radius:.16cqw;text-transform:uppercase}
+.amen .source [aria-label$="SHAPE"] i:after,.amen .big i:after{background:radial-gradient(circle at 30% 20%,#ffc089,#e16630 75%);border-color:#b6531e}
+.amen .display{width:22.3cqw;border:.19cqw solid #181d19;box-shadow:inset 0 .11cqw .48cqw #0009,0 .07cqw .05cqw #fff6;border-radius:.28cqw;color:#a6f2ae;background:#12271f;font:600 .92cqw Consolas,monospace;text-align:left;letter-spacing:.04em}
+.amen .display svg{display:block;width:100%;background:repeating-linear-gradient(90deg,#a4e89a1a 0 .06cqw,transparent .06cqw 10%),repeating-linear-gradient(#a4e89a1a 0 .06cqw,transparent .06cqw 25%)}
+.amen .display path{stroke:#adffaf;stroke-width:1.75;filter:drop-shadow(0 0 .14cqw #63ff7a66);fill:none}
+.amen .trace div{display:flex;justify-content:space-between;padding:.49cqw .58cqw;border-bottom:1px solid #a4e89a38}
+.amen .trace b{text-transform:uppercase}
+.amen .curve b{position:absolute;top:.36cqw;right:.6cqw}
+.amen #plate strong span{color:#f09461;-webkit-text-stroke:0}
+.amen #status{color:#acffbf}
+.amen #manual{height:15.8cqw}
+.amen #left .wheel{height:5.7cqw;translate:0 -1.6cqw}
+.amen #left .wheel .val{top:calc(100% + 1.28cqw)}
+@media(max-width:959px){
+ .amen #panel{width:200%;height:218.4cqw}
+ .amen #panel .module:nth-child(n){translate:none}
+ .amen #panel .source:nth-last-child(-n+2){translate:-50cqw 22.15cqw}
+ .amen #panel .lower:nth-child(n){translate:0 44.3cqw}
+ .amen #panel .lower:is([data-name="UTILITIES"],[data-name="FILTER ENV"],[data-name="AMP ENV"],[data-name="OUTPUT"],[data-name="SPRING REVERB"]){translate:-50cqw 76.95cqw}
+ .amen #manual{height:31.6cqw}
+}
