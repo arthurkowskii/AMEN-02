@@ -1,0 +1,29 @@
+﻿Domaine;Quantit?;R?f?rence / sp?cification;Usage;Statut;Note
+M?canique;1 kg;PETG gris anthracite ou noir mat, 1,75 mm;Demi-coques imprim?es + essais;? commander;
+M?canique;1;Plaque fa?ade 3 mm, 300 ? 150 mm, d?cor s?rigraphi?;Fa?ade A2 CONFORT;? commander apr?s m?tr?;Voir DXF et SVG
+M?canique;4;Vis M2.5 ? 8 t?te bomb?e, inox;Fixation fa?ade / bossages PETG;? commander;
+M?canique;8;Vis M2.5 ? 6 t?te bomb?e, inox;?cran et Pi/HAT;? commander;
+M?canique;1;Ventilateur 40 ? 40 ? 10 mm 5 V, 2 fils;Refroidissement arri?re;? commander;
+M?canique;4 + 4;Vis M3 ? 16 + ?crous M3;Ventilateur / plaquette I/O;? commander;
+M?canique;1;Nappe FFC 15 broches, pas 1,0 mm, contacts oppos?s, 150 mm;Interface DSI si la nappe 50 mm fournie est trop courte;? commander;V?rifier broches et rabats apr?s r?ception
+M?canique;1;Plaquette pastill?e 80 ? 50 mm ou stripboard;Interface MIDI/clock;? commander;
+M?canique;1;Fil 22 AWG multibrins, gaine thermor?tractable, cosses;C?blage interne;? commander;
+Audio;1;Jack 6,35 mm TRS st?r?o panneau, Rean NYS230 ou ?quivalent;MAIN OUT;? commander;"Trou panneau ? 10,4 mm ; ?paisseur maxi 3,5?4 mm"
+Audio;1;Embase jack 3,5 mm TRS panneau M8, type PJ3410 / Cliff FC681374V;CASQUE;? commander;Trou panneau ? 8,4 mm
+MIDI/Clock;4;Embase jack 3,5 mm TRS panneau M8, type PJ3410;MIDI IN/OUT + CLOCK IN/OUT;? commander;Trous ? 8,4 mm
+Alimentation;1;Rallonge panneau USB-C 5 A, 20 cm, extr?mit? interne coud?e;Alimentation du Pi 4 depuis panneau arri?re;? commander;V?rifier entraxe 25 mm et d?coupe avant impression finale
+Alimentation;1;Bloc secteur USB-C 5,1 V / 3 A minimum;Alimentation Pi 4;? confirmer;Si non d?j? disponible
+Stockage;1;Carte microSD 32 Go A1/A2;Syst?me Raspberry Pi OS;? confirmer;Si non d?j? disponible
+Interface;1;H11L1 (DIP-6) ou H11L2;MIDI IN opto-isol? 3,3 V;? commander;Pr?voir support DIP-6
+Interface;1;SN74HCT125N (DIP-14);MIDI OUT et CLOCK OUT tamponn?s 5 V;? commander;Pr?voir support DIP-14
+Interface;3;1N4148 (DO-35);Protection boucle MIDI et entr?e clock;? commander;
+Interface;1;BZX55C3V3 (zener 3,3 V, DO-35);?cr?tage entr?e CLOCK;? commander;Alternative THT au BAT54S CMS
+Interface;3;R?sistances 1/4 W 220 ?;Boucle MIDI IN/OUT;? commander;
+Interface;2;R?sistances 1/4 W 4,7 k?;Rappel MIDI IN, s?rie CLOCK IN;? commander;
+Interface;1;R?sistance 1/4 W 100 k?;Rappel bas CLOCK IN;? commander;
+Interface;1;R?sistance 1/4 W 1 k?;S?rie CLOCK OUT;? commander;
+Interface;2;R?sistances 1/4 W 100 ?;S?rie sorties audio L/R vers jack 6,35;? commander;
+Interface;3;Condensateurs c?ramique 100 nF;D?couplage H11L1, 74HCT125, filtre CLOCK;? commander;
+Interface;1;C?ble USB-A vers micro-USB court;Liaison Pico H au Raspberry Pi;? confirmer;Longueur 15?20 cm conseill?e
+Interface;2;Connecteurs/ cordons RCA m?le ou c?ble blind? ? souder;Reprise sorties ligne du DAC+;? choisir au montage;Ne pas court-circuiter les masses
+Outillage;?;Pistolet ? colle, fer, pompe ? dessouder, multim?tre, pied ? coulisse;Assemblage et contr?le;Disponible ou ? pr?voir;Contr?ler les clones EC11/RK097 ? r?ception

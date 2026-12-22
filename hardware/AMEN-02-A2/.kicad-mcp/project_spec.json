@@ -1,0 +1,165 @@
+{
+  "connector_refs": [
+    "J1",
+    "J2"
+  ],
+  "decoupling_pairs": [
+    {
+      "ic_ref": "U1",
+      "cap_refs": [
+        "C4"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U2",
+      "cap_refs": [
+        "C5"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U3",
+      "cap_refs": [
+        "C6"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U4",
+      "cap_refs": [
+        "C7"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U5",
+      "cap_refs": [
+        "C8"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U6",
+      "cap_refs": [
+        "C9"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U7",
+      "cap_refs": [
+        "C10"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U8",
+      "cap_refs": [
+        "C11"
+      ],
+      "max_distance_mm": 3.0
+    },
+    {
+      "ic_ref": "U9",
+      "cap_refs": [
+        "C12"
+      ],
+      "max_distance_mm": 3.0
+    }
+  ],
+  "critical_nets": [
+    "+3V3",
+    "CUTOFF",
+    "RESONANCE",
+    "VOLUME",
+    "PANEL_CLK",
+    "PANEL_LOAD_N",
+    "LED_CLK",
+    "LED_LATCH",
+    "LED_OE_N"
+  ],
+  "power_tree_refs": [],
+  "analog_refs": [
+    "RV1",
+    "RV2",
+    "RV3"
+  ],
+  "digital_refs": [
+    "A1",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9"
+  ],
+  "sensor_cluster_refs": [],
+  "required_sheets": [],
+  "optional_sheets": [],
+  "rf_keepout_regions": [],
+  "manufacturer": "",
+  "manufacturer_tier": "",
+  "functional_spacing_mm": 5.0,
+  "thermal_hotspots": [],
+  "critical_frequencies_mhz": [],
+  "power_rails": [],
+  "interfaces": [
+    {
+      "kind": "custom",
+      "refs": [
+        "J1"
+      ],
+      "net_prefix": "MX_",
+      "impedance_target_ohm": null,
+      "differential": false,
+      "diff_skew_max_ps": null,
+      "length_target_mm": null,
+      "length_match_tolerance_mm": 5.0,
+      "layer_hint": "",
+      "notes": "Extension piano passive, hors tension. GP0-7 colonnes tirees au +3V3, GP8-15 lignes actives a zero, autres lignes haute impedance. Une diode par MX, cathode vers la ligne. Aucun rail exporte. Protection ESD a etudier."
+    },
+    {
+      "kind": "custom",
+      "refs": [
+        "J2"
+      ],
+      "net_prefix": "",
+      "impedance_target_ohm": null,
+      "differential": false,
+      "diff_skew_max_ps": null,
+      "length_target_mm": null,
+      "length_match_tolerance_mm": 5.0,
+      "layer_hint": "",
+      "notes": "Acces de test 3.3V GP16-21 pour lecture des 51 contacts et pilotage des voyants. Alimentation Pico H par USB du Pi 4 B uniquement."
+    }
+  ],
+  "mechanical": {
+    "outline_dxf_path": "",
+    "board_width_mm": 300.0,
+    "board_height_mm": 150.0,
+    "mount_holes": [],
+    "connector_placement": [],
+    "connector_mating": [],
+    "max_height_mm": null,
+    "enclosure_step_path": "",
+    "notes": "Coque imprimee 300x150x65 mm, paroi 3, fond 3, separation X150. Facade 3 mm serigraphiee, fenetre ecran 109x65,8 centree (150;45,5). PCB commande face composants Z10 (fenetre 124x79). Ecran Waveshare 121x76x14,7 fixe facade; Pi4 retourne 180 deg derriere ecran; HAT DAC+ sur entretoises 9 mm. Paroi arriere Y0: USB-C X52, MAIN 6,35 X82, TRS 3,5 X200/220/240/260/280, axe Z34. Ventilateur 40 mm paroi droite Y120/Z34. Voir mechanical/AMEN-02_Build-Guide.md; cotes clones EC11/RK097 a confirmer."
+  },
+  "compliance": [],
+  "cost": {
+    "unit_cost_usd_max": null,
+    "volume_units": 1,
+    "nre_budget_usd": null,
+    "prefer_jlcpcb_basic_parts": false
+  },
+  "thermal": {
+    "ambient_c": 25.0,
+    "max_component_c": 85.0,
+    "airflow": "natural",
+    "ambient_airflow_m_s": null,
+    "thermal_resistance_target_c_per_w": null
+  }
+}

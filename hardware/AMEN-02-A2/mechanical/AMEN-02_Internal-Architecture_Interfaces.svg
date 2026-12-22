@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="420" height="297" fill="#faf8f1"/>
+<text x="34.00" y="18.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="700" font-size="3.8" fill="#172c32">AMEN 02    /    A2 CONFORT    /    INTERFACES &amp; PROFONDEURS</text>
+<text x="386.00" y="18.00" text-anchor="end" font-family="Consolas, sans-serif" font-weight="700" font-size="3.5" fill="#b34420">PLAN 2 / 2    ·    ÉCHELLE 1:1 SUR A3</text>
+<text x="32.00" y="34.00" text-anchor="start" font-family="Segoe UI, sans-serif" font-weight="700" font-size="8.6" fill="#172c32">Panneau arrière 300 × 65 mm et empilage en profondeur</text>
+<text x="34.00" y="49.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="3.0" fill="#52666a">PANNEAU ARRIÈRE — VUE DEPUIS L’EXTÉRIEUR (X inversé à la lecture ; repères X donnés depuis le bord gauche de la façade</text>
+<rect x="60.00" y="72.00" width="300.00" height="65.00" rx="5" fill="none" stroke="#172c32" stroke-width="0.5"/>
+<line x1="52.00" y1="106.00" x2="368.00" y2="106.00" stroke="#52666a" stroke-width="0.3" stroke-dasharray="7 3"/>
+<text x="50.00" y="105.00" text-anchor="end" font-family="Consolas, sans-serif" font-weight="400" font-size="2.7" fill="#52666a">Z = 0</text>
+<text x="370.00" y="105.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.7" fill="#52666a">Z = 65</text>
+<rect x="107.00" y="103.50" width="10.00" height="5.00" rx="1" fill="none" stroke="#172c32" stroke-width="0.4"/>
+<circle cx="99.50" cy="106.00" r="1.35" fill="none" stroke="#172c32" stroke-width="0.35"/>
+<circle cx="124.50" cy="106.00" r="1.35" fill="none" stroke="#172c32" stroke-width="0.35"/>
+<circle cx="142.00" cy="106.00" r="5.20" fill="none" stroke="#172c32" stroke-width="0.45"/>
+<circle cx="260.00" cy="106.00" r="4.20" fill="none" stroke="#172c32" stroke-width="0.45"/>
+<circle cx="280.00" cy="106.00" r="4.20" fill="none" stroke="#172c32" stroke-width="0.45"/>
+<circle cx="300.00" cy="106.00" r="4.20" fill="none" stroke="#172c32" stroke-width="0.45"/>
+<circle cx="320.00" cy="106.00" r="4.20" fill="none" stroke="#172c32" stroke-width="0.45"/>
+<circle cx="340.00" cy="106.00" r="4.20" fill="none" stroke="#172c32" stroke-width="0.45"/>
+<line x1="112.00" y1="101.00" x2="112.00" y2="58.00" stroke="#52666a" stroke-width="0.22"/>
+<text x="112.00" y="55.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="2.9" fill="#b34420">ALIM USB-C</text>
+<text x="112.00" y="118.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.5" fill="#52666a">X=52 · Z=34</text>
+<line x1="142.00" y1="101.00" x2="142.00" y2="70.00" stroke="#52666a" stroke-width="0.22"/>
+<text x="142.00" y="67.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="2.9" fill="#b34420">MAIN OUT 6,35 TRS</text>
+<text x="142.00" y="118.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.5" fill="#52666a">X=82 · Z=34</text>
+<line x1="260.00" y1="101.00" x2="260.00" y2="70.00" stroke="#52666a" stroke-width="0.22"/>
+<text x="260.00" y="67.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="2.9" fill="#b34420">CASQUE 3,5</text>
+<text x="260.00" y="118.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.5" fill="#52666a">X=200 · Z=34</text>
+<line x1="280.00" y1="101.00" x2="280.00" y2="70.00" stroke="#52666a" stroke-width="0.22"/>
+<text x="280.00" y="67.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="2.9" fill="#b34420">MIDI IN</text>
+<text x="280.00" y="118.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.5" fill="#52666a">X=220 · Z=34</text>
+<line x1="300.00" y1="101.00" x2="300.00" y2="70.00" stroke="#52666a" stroke-width="0.22"/>
+<text x="300.00" y="67.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="2.9" fill="#b34420">MIDI OUT</text>
+<text x="300.00" y="118.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.5" fill="#52666a">X=240 · Z=34</text>
+<line x1="320.00" y1="101.00" x2="320.00" y2="70.00" stroke="#52666a" stroke-width="0.22"/>
+<text x="320.00" y="67.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="2.9" fill="#b34420">CLOCK IN</text>
+<text x="320.00" y="118.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.5" fill="#52666a">X=260 · Z=34</text>
+<line x1="340.00" y1="101.00" x2="340.00" y2="70.00" stroke="#52666a" stroke-width="0.22"/>
+<text x="340.00" y="67.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="2.9" fill="#b34420">CLOCK OUT</text>
+<text x="340.00" y="118.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.5" fill="#52666a">X=280 · Z=34</text>
+<text x="34.00" y="151.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="700" font-size="3.4" fill="#b34420">PERCAGES PANNEAU ARRIERE (paroi Y=0, epaisseur 3 mm)</text>
+<text x="34.00" y="159.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.95" fill="#172c32">XF = 52, ZF = 34 : encoche 10 × 5 mm + 2 trous Ø 2,7 à X = 39,5 / 64,5 (rallonge panneau USB-C 5 A, 20 cm).</text>
+<text x="34.00" y="166.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.95" fill="#172c32">X = 82, Z = 34 : Ø 10,4 mm pour jack 6,35 TRS panneau (Rean NYS230 ou équivalent, épaisseur maxi 3,5–4 mm).</text>
+<text x="34.00" y="173.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.95" fill="#172c32">X = 200 / 220 / 240 / 260 / 280, Z = 34 : 5 × Ø 8,4 mm pour embases 3,5 TRS/TS à vis M8 (type PJ3410, rondelle 9 mm).</text>
+<text x="34.00" y="180.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.95" fill="#172c32">Câblage : les 5 embases 3,5 sont montées sur une plaquette d’interface 80 × 50 mm au fond (voir BOM) ; le jack 6,35 est câblé aux sorties L/R du DAC+.</text>
+<text x="32.00" y="196.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="700" font-size="3.5" fill="#b34420">COUPE D EPAISSEUR (AXE Z) AU CENTRE DE L ECRAN</text>
+<line x1="60.00" y1="208.00" x2="60.00" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="60.00" y="207.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.6" fill="#52666a">0</text>
+<line x1="84.62" y1="208.00" x2="84.62" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<line x1="109.23" y1="208.00" x2="109.23" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="109.23" y="207.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.6" fill="#52666a">10</text>
+<line x1="133.85" y1="208.00" x2="133.85" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<line x1="158.46" y1="208.00" x2="158.46" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="158.46" y="207.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.6" fill="#52666a">20</text>
+<line x1="183.08" y1="208.00" x2="183.08" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<line x1="207.69" y1="208.00" x2="207.69" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="207.69" y="207.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.6" fill="#52666a">30</text>
+<line x1="232.31" y1="208.00" x2="232.31" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<line x1="256.92" y1="208.00" x2="256.92" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="256.92" y="207.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.6" fill="#52666a">40</text>
+<line x1="281.54" y1="208.00" x2="281.54" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<line x1="306.15" y1="208.00" x2="306.15" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="306.15" y="207.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.6" fill="#52666a">50</text>
+<line x1="330.77" y1="208.00" x2="330.77" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<line x1="355.38" y1="208.00" x2="355.38" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="355.38" y="207.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.6" fill="#52666a">60</text>
+<line x1="380.00" y1="208.00" x2="380.00" y2="211.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="220.00" y="211.00" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="400" font-size="2.7" fill="#52666a">Profondeur Z (mm)</text>
+<rect x="60.00" y="216.00" width="14.77" height="12.00" rx="0" fill="none" stroke="#d8c48c" stroke-width="0.35"/>
+<text x="67.38" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">1</text>
+<rect x="74.77" y="216.00" width="72.37" height="12.00" rx="0" fill="none" stroke="#a7c9db" stroke-width="0.35"/>
+<text x="110.95" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">2</text>
+<rect x="147.14" y="216.00" width="7.88" height="12.00" rx="0" fill="none" stroke="#8fbd9c" stroke-width="0.35"/>
+<text x="151.08" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">3</text>
+<rect x="155.02" y="216.00" width="44.31" height="12.00" rx="0" fill="none" stroke="#e6e1d4" stroke-width="0.35"/>
+<text x="177.17" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">4</text>
+<rect x="199.32" y="216.00" width="7.88" height="12.00" rx="0" fill="none" stroke="#e6c181" stroke-width="0.35"/>
+<text x="203.26" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">5</text>
+<rect x="207.20" y="216.00" width="59.57" height="12.00" rx="0" fill="none" stroke="#d1a255" stroke-width="0.35"/>
+<text x="236.98" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">6</text>
+<rect x="266.77" y="216.00" width="98.46" height="12.00" rx="0" fill="none" stroke="#f4efe2" stroke-width="0.35"/>
+<text x="316.00" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">7</text>
+<rect x="365.23" y="216.00" width="14.77" height="12.00" rx="0" fill="none" stroke="#8b8f8d" stroke-width="0.35"/>
+<text x="372.62" y="223.50" text-anchor="middle" font-family="Consolas, sans-serif" font-weight="700" font-size="3.0" fill="#172c32">8</text>
+<text x="60.00" y="237.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">1  Façade sérigraphiée 3 mm  -  Z 0-3 mm</text>
+<text x="60.00" y="243.40" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">2  Écran Waveshare 18396 (≈14,7 mm)  -  Z 3-17,7 mm</text>
+<text x="60.00" y="249.80" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">3  PCB Pi 4 B (1,6 mm)  -  Z 17,7-19,3 mm</text>
+<text x="60.00" y="256.20" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">4  Entretoises 9 mm  -  Z 19,3-28,3 mm</text>
+<text x="225.00" y="237.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">5  PCB HAT DAC+ (1,6 mm)  -  Z 28,3-29,9 mm</text>
+<text x="225.00" y="243.40" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">6  Connecteurs DAC+ / Pi (≈12 mm)  -  Z 29,9-42 mm</text>
+<text x="225.00" y="249.80" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">7  Volume libre câbles (≈20 mm)  -  Z 42-62 mm</text>
+<text x="225.00" y="256.20" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#172c32">8  Fond imprimé 3 mm  -  Z 62-65 mm</text>
+<line x1="60.00" y1="215.00" x2="380.00" y2="215.00" stroke="#52666a" stroke-width="0.4"/>
+<text x="32.00" y="271.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="700" font-size="3.4" fill="#b34420">ORDRE D ASSEMBLAGE</text>
+<text x="32.00" y="280.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.75" fill="#172c32">1 Imprimer les 2 demi-coques et assembler les queues d’aronde.  2 Fixer écran, Pi4B et HAT entre eux.  3 Visser la façade sur les 4 bossages M2.5.  4 Câbler I/O et ventilateur.  5 Fermer, tester alimentation hors charge.</text>
+<line x1="34.00" y1="286.00" x2="386.00" y2="286.00" stroke="#52666a" stroke-width="0.25"/>
+<text x="34.00" y="293.00" text-anchor="start" font-family="Consolas, sans-serif" font-weight="400" font-size="2.8" fill="#52666a">PROFONDEUR TOTALE 65 mm  ·  PLAN 2/2  ·  DOCUMENT DE TRAVAIL — MESURER LES COMPOSANTS À RÉCEPTION</text>
+<text x="386.00" y="293.00" text-anchor="end" font-family="Consolas, sans-serif" font-weight="700" font-size="2.8" fill="#52666a">AMEN 02 / A2 CONFORT</text>
+</svg>

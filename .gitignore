@@ -2,3 +2,9 @@
 Thumbs.db
 *.log
 node_modules/
+/hardware/**/output/
+/hardware/**/.kicad-mcp-backups/
+/hardware/**/.kicad-mcp/visual-diff-*
+/hardware/**/*.kicad_prl
+/hardware/**/*.kicad_sch.*.bak
+/hardware/**/~*.lck
