@@ -15,7 +15,7 @@ Projet hybride : synthétiseur numérique autonome, prototype Web Audio statique
 - Raspberry Pi 4 B maître (audio, écran DSI, DAC+ en HAT I2S) ; Pico H dédié à la façade par USB.
 - 13 encodeurs poussoirs, 3 potentiomètres, 12 boutons, 16 voyants ; lecture par 7 × 74HC165 et pilotage LED par 2 × 74HC595.
 - Le Pico est saturé par la façade : MIDI et clock se raccordent au Pi (UART GPIO14/15, clock GPIO17/12), jamais directement au Pico. Aucun GPIO Pi n’est tolérant 5 V.
-- Le schéma KiCad est actuellement à 0 violation ERC mais le PCB n’est ni implanté ni routé ; **ne jamais produire de Gerbers « prêts à fabriquer » sans transfert, placement, routage et DRC validés**. Le fichier `AMEN 02.blend` est un rendu visuel, pas la référence d’implantation interne.
+- PCB de commande A2 implanté et routé sur deux couches (288 × 139 mm, découpe écran ouverte vers l’arrière). Les axes des prises sur panneau sont sur `User.Drawings`. Les 16 voyants restent à valider et à reporter dans le DXF. Revoir découplage, routage et encombrements réels avant fabrication. **Ne jamais produire de Gerbers « prêts à fabriquer » sans transfert, placement, routage et DRC validés**. Le fichier `AMEN 02.blend` est un rendu visuel, pas la référence d’implantation interne.
 - Connecteurs arrière figés : USB-C alimentation, MAIN OUT 6,35 mm TRS, casque 3,5 mm, MIDI IN/OUT et CLOCK IN/OUT en 3,5 mm TRS/TS ; coque imprimée 300 × 150 × 65 mm en deux demi-coques pour plateau 256 mm.
 
 ## Vérifications et commandes utiles
