@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMEN 02 · Prototype logiciel</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="amen.css">
+</head>
+<body>
+<main>
+<nav id="topbar">
+ <strong class="brand">AMEN <span>02</span></strong>
+ <span class="tag">PROTOTYPE LOGICIEL · WEB AUDIO</span>
+ <select id="presetSelect" aria-label="Preset"></select>
+ <div class="space"></div>
+ <button id="midiBtn" aria-pressed="false" title="Activer les entrées MIDI (Chrome/Edge)">MIDI</button>
+ <select id="midiChannel" aria-label="Canal MIDI"><option value="">MIDI · Tous</option></select>
+ <button id="sampleBtn" title="Charger un sample WAV/AIFF/MP3 pour le mode SAMPLE">Sample…</button>
+ <input id="sampleFile" type="file" accept="audio/*" hidden>
+ <button id="panicBtn" title="Couper le son et vider les délais (Échap)">Stop · Échap</button>
+</nav>
+<div id="case"><div id="panel" aria-label="Façade AMEN 02"></div></div>
+<section id="playbar">
+ <div id="octBox">
+  <button id="octDown" aria-label="Octave inférieure">−</button><b id="octLabel">Oct. 0</b><button id="octUp" aria-label="Octave supérieure">+</button>
+  <button id="hold2" title="Tenir les notes (Espace)">HOLD</button>
+ </div>
+ <div id="keys" aria-label="Clavier de test"></div>
+ <div id="readout">
+  <span id="status">Prêt · clique une touche ou joue au clavier</span>
+  <span id="meterBox"><i class="vu"><b id="vuL"></b></i><i class="vu"><b id="vuR"></b></i><span id="voices">0 voix</span></span>
+ </div>
+</section>
+<div id="hint">Glisser ↕ sur les commandes ou les champs de l’écran · Molette · Clic = appui encodeur · Double-clic = valeur par défaut · Jouer : Q Z S E D F T G Y H U J K · Espace = HOLD · ← → = octave · Échap = stop</div>
+</main>
+<script src="wavetables.js"></script>
+<script src="defs.js"></script>
+<script src="presets.js"></script>
+<script src="dsp.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
