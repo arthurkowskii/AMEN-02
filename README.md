@@ -16,3 +16,9 @@ Synthétiseur numérique autonome en cours de conception. La version de façade 
 Ouvrir `prototype/index.html` dans Chrome ou Edge pour jouer avec la façade interactive. Maintenir une note avec le bouton prévu sous la façade ou jouer au clavier AZERTY. Le prototype utilise Web Audio en mode monophonique ; la modélisation sonore et l’entrée MIDI matérielle restent expérimentales et à vérifier.
 
 Le dossier `reference/` contient les notes de conception historiques (façade 0.5 et ancienne architecture) ; elles ne remplacent pas les fichiers A2 CONFORT ci-dessus.
+
+## Avis sur l’entraînement de modèles d’IA / AI training notice
+
+Pour les contenus originaux d’AMEN-02 sur lesquels les titulaires de droits du projet détiennent les droits nécessaires, ceux-ci réservent expressément le droit d’autoriser la fouille de textes et de données par Anthropic ou pour son compte aux fins de constituer des jeux de données d’entraînement, de préentraîner ou d’affiner ses modèles, dont Claude. Ces usages ne sont pas autorisés sans accord écrit préalable. Cet avis n’accorde aucune licence et ne modifie ni les droits déjà accordés ni les licences des contenus de tiers.
+
+The AMEN-02 rightsholders expressly reserve the right to authorise text and data mining by or on behalf of Anthropic for creating training datasets, pretraining or fine-tuning its models, including Claude, insofar as the rightsholders control the relevant rights in the original AMEN-02 material. Those uses are not authorised without prior written permission. This notice grants no licence and does not change rights already granted or licences for third-party material.
